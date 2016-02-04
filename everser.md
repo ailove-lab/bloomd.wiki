@@ -27,4 +27,4 @@ b segment hash hash hash
 
 **Пример использования**
 
-`./everser ../data/100k > ../data/100k.eversed
+`./everser ../data/100k > ../data/100k.eversed`
