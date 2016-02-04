@@ -1,13 +1,25 @@
-|Комманда |Описание |
-|---------|---------|
-    create - Create a new filter (a filter is a named bloom filter)
-    list - List all filters or those matching a prefix
-    drop - Drop a filters (Deletes from disk)
-    close - Closes a filter (Unmaps from memory, but still accessible)
-    clear - Clears a filter from the lists (Removes memory, left on disk)
-    check|c - Check if a key is in a filter
-    multi|m - Checks if a list of keys are in a filter
-    set|s - Set an item in a filter
-    bulk|b - Set many items in a filter at once
-    info - Gets info about a filter
-    flush - Flushes all filters or just a specified one
+|Комманда |Описание                                                |
+|---------|--------------------------------------------------------|
+|create   |Создать новый блум фильтр с указанным именем            |
+|list     |Список всех фильтров с указанным префиксом              |
+|drop     |Удаление фильтров с диска                               |
+|close    |Выгрузка фильтра из памяти                              |
+|clear    |Удаление фильтра из списка, но копия на диске остается  |
+|check|c  |Проверка наличия ключа в указанном фильтр               |
+|multi|m  |Проверка списка ключей в указаном фильтре               |
+|**get|g**|Проверка ключа во всех фильтрах                         |
+|set|s    |Запись ключа в фильтр                                   |
+|bulk|b   |Запись списка ключей в фильтр                           |
+|info     |Информация об указанном фильтре                         |
+|flush    |Очищает все или указанный фильтр                        |
+
+
+**get|g**
+
+Новая комманда для восстановления сегментов заданнго ключа, пробегается по всем фильтрам и строит ответ в начальном формате: `key seg/seg/seg/.../seg` 
+
+В ответ включаются только те сегменты, фильтры которых дали положительный ответ на `check`.
+
+Ответ может содержать лишние сегменты, отсутсвующие в оригинале (из-за ложно-позитвного срабатывания), но обязательно содержит все изначальные.
+
+Качество сжатия, вероятность ложнопозитивного срабатывания задается в [[настройках|Настройки]].
