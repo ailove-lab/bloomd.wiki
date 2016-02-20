@@ -20,6 +20,11 @@ Virtualization:        VT-x
 |Индексация | 23.4с <br> 1.1М kwps |
 |Чтение | 545с <br> 52K krps |
 
+
+##  Чтениея 0.1M ключей
+
+0.1M keys - **79K krps**
+
 ```
 PROC: 24
 //// LOADING ////
@@ -46,7 +51,13 @@ Free blooms
 Free integral seg counter
 Free seg_keys[] and seg_cnts[]
 7 ms
+```
 
+## Чтение 28М ключей
+
+28M keys - **49K krps**
+
+```
 PROC: 24
 //// LOADING ////
 1258 ms
