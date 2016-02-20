@@ -21,7 +21,7 @@ Virtualization:        VT-x
 |Чтение | 545с <br> 52K krps |
 
 
-##  Чтениея 0.1M ключей
+##  Чтениея 0.1M ключей 1.3с
 
 0.1M keys - **79K krps**
 
@@ -53,7 +53,7 @@ Free seg_keys[] and seg_cnts[]
 7 ms
 ```
 
-## Чтение 28М ключей
+## Чтение 28М ключей - 580с
 
 28M keys - **49K krps**
 
