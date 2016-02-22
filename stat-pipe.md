@@ -12,8 +12,14 @@ clang -Wall -O3 -o stat-pipe stat-pipe.c
 
 ## Запуск
 
+Все архивы в один поток
 ```
 lzop -dc ./data/*.lzo | stat-pipe > stat.txt
+```
+
+Паралельно
+```
+parallel 'lzop -cd {} | ./stat-pipe  > {.}.stat' ::: ./data/*.lzo
 ```
 
 ## Тесты
