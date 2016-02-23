@@ -1,1 +1,2 @@
-[cuckoo-filter.pdf](doc/cuckoo-filter.pdf)
+Описание: [cuckoo-filter.pdf](doc/cuckoo-filter.pdf)
+
