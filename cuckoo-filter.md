@@ -1,1 +1,1 @@
-[cuckoo filter](doc/cuckoo-filter.pdf)
+[cuckoo-filter.pdf](doc/cuckoo-filter.pdf)
