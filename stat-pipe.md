@@ -22,6 +22,14 @@ lzop -dc ./data/*.lzo | stat-pipe > stat.txt
 parallel 'lzop -cd {} | ./stat-pipe  > {.}.stat' ::: ./data/*.lzo
 ```
 
+## Прочее
+
+Конвертация статистики в bloomd протокол
+
+```
+cat statistics.txt | sed -e 's/ / capacity=/' -e 's/^/create /' -e 's/$/ prob=0.01/' | nc -q 1 localhost 8673
+```
+
 ## Тесты
 
 Скорость обработки одного заархивированного дампа (0.9G в lzo архиве) занимает ~20 секунд.
