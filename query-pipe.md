@@ -1,9 +1,9 @@
 Утилита проверки bloom фильтров созданных утилитой [indexer-bloom](indexer-bloom)
 
-## [Однопоточная](https://github.com/ailove-lab/bloomd/commit/419d4ef3a3fdeae11d4f2ba3f7d983597797b36f) версия
-
 * Загружает все вильтры из папки ./blooms
 * Читает ключи из pipe и проверяет их наличие во всех загруженных фильтрах
+
+## [Однопоточная](https://github.com/ailove-lab/bloomd/commit/419d4ef3a3fdeae11d4f2ba3f7d983597797b36f) версия
 
 | Параметр | Значение |
 |----------|----------|
