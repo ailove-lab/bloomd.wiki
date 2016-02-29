@@ -170,3 +170,4 @@ bpe - bits per entry
 | 2000 |  0.0% | 13.5% |  81.9% |  98.0% |  99.8% |
 
 [[/img/libbloom-stat.png]]
+[[/img/libbloom-stat2.png]]
