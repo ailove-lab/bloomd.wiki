@@ -119,7 +119,7 @@ bpe - bits per entry
 
 По [формуле Бернули](https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D1%83%D0%BB%D0%B0_%D0%91%D0%B5%D1%80%D0%BD%D1%83%D0%BB%D0%BB%D0%B8) вероятность получения ответа без ложно-позитивного результата:
 
-**(1-p)<sup>n</sup>** 
+**(1-p)<sup>n</sup>** [[https://upload.wikimedia.org/math/4/2/b/42b3ad133cbf38166e4de2f56c24f543.png]]
 
 где p - погрешность bloom фильтра, n - ко-во фильтров
 
