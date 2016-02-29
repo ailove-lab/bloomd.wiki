@@ -121,7 +121,7 @@ bpe - bits per entry
 
 [[https://upload.wikimedia.org/math/4/2/b/42b3ad133cbf38166e4de2f56c24f543.png]]
 
-Для случая k=0, **P = (1-p)<sup>n</sup>**
+Для случая k=0, **P<sub>o,n</sub> = (1-p)<sup>n</sup>**
 
 где p - погрешность bloom фильтра, n - ко-во фильтров, k - ко-во ложно-позитивных срабатываний
 
